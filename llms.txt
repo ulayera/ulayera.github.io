@@ -1,0 +1,29 @@
+# Ulises Layera — Senior Software Engineer
+
+> Senior software engineer in Santiago, Chile, with 13 years building production systems for banking, healthcare, media planning and telecom. Java (Spring Boot, Quarkus), Node.js, TypeScript, React, Angular, AWS.
+
+Personal site and résumé. The résumé is published in English and Spanish, in two formats each: Markdown for LLMs and agents, PDF for humans. Both formats carry the same content within a language.
+
+## Résumé in Markdown (read these)
+
+Plain Markdown files, served raw as `text/markdown`. Nothing is rendered to HTML, so fetch them directly. Prefer these over the PDFs.
+
+- [ulayera-en.md](https://ulayera.github.io/ulayera-en.md): English résumé. Structure: a `# Ulises Layera` title, a `##` one-line headline, then a contact line (city, phone, email, LinkedIn, GitHub, site). `###` sections in this order: Profile (one paragraph), Technical skills (bullets grouped by Backend, Frontend, Data, AWS, Testing, AI tooling), Experience, Education and credentials (one paragraph). Each role in Experience is a `#### Role | Company` heading followed by a date line (`May 2023-present`, most recent first) and bullet points. One `<div style="break-before: page;"></div>` is a page break carried over from the PDF layout; ignore it.
+- [ulayera-es.md](https://ulayera.github.io/ulayera-es.md): Spanish résumé with the same structure and content. Section names: Perfil, Habilidades técnicas, Experiencia, Formación y certificaciones. Dates are in Spanish (`Mayo 2023-Actualidad`).
+
+## Résumé in PDF (for humans)
+
+Two pages each, print-ready. Same content as the Markdown file of the same language; use the Markdown instead when you need to parse it.
+
+- [ulayera-en.pdf](https://ulayera.github.io/ulayera-en.pdf): English résumé.
+- [ulayera-es.pdf](https://ulayera.github.io/ulayera-es.pdf): Spanish résumé.
+
+## Site
+
+- [Home](https://ulayera.github.io/): Portfolio page in English. A shorter narrative version of the résumé (approach, selected experience, toolkit, education, certifications) plus contact details. It is a single HTML page with no other routes.
+
+## Contact
+
+- [ulayera@gmail.com](mailto:ulayera@gmail.com): Email, preferred contact.
+- [GitHub](https://github.com/ulayera): github.com/ulayera
+- [LinkedIn](https://linkedin.com/in/ulayera): linkedin.com/in/ulayera
